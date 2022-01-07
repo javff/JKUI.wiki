@@ -1,4 +1,4 @@
-### JJUButton
+### MainButton
 
 This UIComponents represent a button with standard look and feel. 
 
@@ -11,7 +11,7 @@ struct ContentView: View {
 
     var body: some View {
 
-      JJUIButton(text: "Primary",
+      MainButton(text: "Primary",
                  icon: nil,
                  configuration: config,
                  state: $buttonState) { }
@@ -26,14 +26,14 @@ struct ContentView: View {
 
     var body: some View {
 
-       JJUIButton(
+       MainButton(
                         text: "Icon Left",
                         icon: AppButtonIcon(position: .left, name: "star.fill"),
                         configuration: .init(size: .large, type: .primary),
                         state: $buttonState
                     ) { }
                     
-                    JJUIButton(
+                    MainButton(
                         text: "Icon Right",
                         icon: AppButtonIcon(position: .right, name: "star.fill"),
                         configuration: .init(size: .large, type: .secondary),
@@ -68,7 +68,7 @@ struct ButtonsPage: View {
           .padding()
                 
            HStack(spacing: 5) {
-             JJUIButton(text: "Primary",
+             MainButton(text: "Primary",
                         icon: nil,
                         configuration: .init(size: .large, type: .primary),
                         state: $buttonState
